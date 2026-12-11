@@ -1,5 +1,24 @@
 [
   {
+    "version": "0.0.63",
+    "date": "2026-12-11",
+    "lede": "A new paint engine brings layers, masks, generators and baked maps; split view shows the scene through two cameras side by side; DLSS Ray Reconstruction cleans the ray-traced viewport on NVIDIA RTX cards; Displace texture loads large UDIM sets at full resolution.",
+    "highlights": [
+      "Paint engine (alpha)",
+      "DLSS",
+      "Split view",
+      "View cube in the viewport corner",
+      "Wrap tool",
+      "Retopo tool"
+    ],
+    "notesUrl": "https://klaysculpt.com/releases/0.0.63",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ]
+  },
+  {
     "version": "0.0.62",
     "date": "2026-11-23",
     "lede": "Tiles subdivision to sculpt above 500 million polygons, Alpha Studio to paint brush alphas, ZBrush .ztl import (alpha), dynamic alphas that change with pen pressure, record a sculpt as an OBJ sequence, a camera that follows a recording, copy modifiers in a new Modifier tab, Flood processes on clay layers, and a scene-wide paint channel view",
