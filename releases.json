@@ -1,5 +1,23 @@
 [
   {
+    "version": "0.0.64",
+    "date": "2026-12-14",
+    "lede": "Bristle paint brushes with 49 new presets, rebuilt solver layers, brushes organised in the Library, and many texture paint fixes.",
+    "highlights": [
+      "Delete lower levels",
+      "Brushes in the Library, with categories",
+      "Fibers brush engine: bristle brushes for texture paint",
+      "Solver layers, rebuilt",
+      "49 new paint brushes"
+    ],
+    "notesUrl": "https://klaysculpt.com/releases/0.0.64",
+    "platforms": [
+      "windows",
+      "macos",
+      "linux"
+    ]
+  },
+  {
     "version": "0.0.63",
     "date": "2026-12-11",
     "lede": "A new paint engine brings layers, masks, generators and baked maps; split view shows the scene through two cameras side by side; DLSS Ray Reconstruction cleans the ray-traced viewport on NVIDIA RTX cards; Displace texture loads large UDIM sets at full resolution.",
